@@ -1,0 +1,23 @@
+# Private monitor records, reports and generated files
+data/
+reports/
+*.sqlite*
+*.db
+*.db-*
+*.lock
+*.log
+*.csv
+*.jsonl
+*.xml
+*.zip
+share-summary.txt
+Duplicate-arrivals*.svg
+Duplicate-arrivals*.png
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
