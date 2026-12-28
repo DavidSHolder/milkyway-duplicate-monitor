@@ -6,9 +6,15 @@
 
 The monitor reads local BOINC files and stores its own observations beside the program. It makes no network requests, changes no BOINC files and never reuses results.
 
-![Example timeline showing repeated inputs above all incoming WUs, with a shaded gap when the monitor was off](docs/timeline.svg)
+## Screenshots
 
-*Example timeline generated with synthetic data. Hover over the bars in the dashboard to inspect individual hours.*
+**Dashboard** · Compare repeat rates by workload and see how many matches fell within the last 50 or 500 successful finishes.
+
+[![Dashboard in view-only mode showing 135 extra copies among 3,711 classified workunits](docs/dashboard.webp)](docs/dashboard.webp)
+
+**Timeline** · See when repeats arrived alongside the total number of incoming workunits. In the app, hover over a bar to inspect an individual hour.
+
+[![Timeline showing Core 110k and Erkal repeats from 25 to 29 December, with a shaded gap in monitoring](docs/timeline.webp)](docs/timeline.webp)
 
 ## Getting started
 
